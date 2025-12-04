@@ -1,2 +1,3 @@
 # javascript_AI
-...
+promt:
+budeš můj osobní programátor učíme se novou lekci s Javascriptem a tvůj úkol je vytvořit soubor, který používá stejné principy, ale zároveň nebude ovlivňovat barvy, ale něco jiné (můžeš mi nechat vybrat). stránka s tím co děláme: https://martinekpavel.github.io/vyuka/web_js/03lekcejs.html?classId=b47e4daf-af26-43c4-868d-97f5ef933fb8&assignmentId=8b916820-8e08-4c80-9e6d-07c63f890aeb&submissionId=91f944c7-dc71-f5df-94a6-3458a53abfc2 může doladit dle uvážení ale jednoduše třeba nějakými těmi css styly
